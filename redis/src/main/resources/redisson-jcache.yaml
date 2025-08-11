@@ -1,0 +1,6 @@
+#singleServerConfig:
+#  address: "redis://127.0.0.1:6379"
+#caches:
+#  employees:
+#    ttl: 0
+#    maxIdleTime: 0
